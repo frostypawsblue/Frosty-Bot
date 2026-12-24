@@ -93,8 +93,8 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#32EDD#",
+      secondary: "#8ab7eb",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
@@ -126,7 +126,7 @@ export const botConfig = {
         closed: "#ED4245",
         pending: "#99AAB5",
       },
-      economy: "#F1C40F",
+      economy: "#32EDD#",
       birthday: "#E91E63",
       moderation: "#9B59B6",
 
@@ -141,7 +141,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "⋆꙳•❅‧*₊⋆☃︎ ‧*❆ ₊⋆",
       // Footer icon URL (null = no icon).
       icon: null,
     },
