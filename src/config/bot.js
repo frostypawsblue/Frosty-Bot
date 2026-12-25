@@ -192,7 +192,7 @@ export const botConfig = {
       collect: 0 * 06 * 0 * 1000,
       work: 0 * 60 * 1000,
       crime: 0 * * 60 * 1000,
-      slut:0 * * 60 * 1000,
+      slut: 0 * * 60 * 1000,
       rob: 4 * 60 * 60 * 1000,
     },
 
