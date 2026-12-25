@@ -189,7 +189,7 @@ export const botConfig = {
 
     // Command cooldowns (milliseconds).
     cooldowns: {
-      collect: 0 * 06 * 0 * 1000,
+      collect: 0 * 6 * 0 * 1000,
       work: 0 * 60 * 1000,
       crime: 0 * * 60 * 1000,
       slut: 0 * * 60 * 1000,
