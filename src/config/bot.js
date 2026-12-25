@@ -165,7 +165,7 @@ export const botConfig = {
       // Plural display name.
       namePlural: "snow coins",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "❄︎",
     },
 
     // Starting balance for new users.
@@ -174,22 +174,25 @@ export const botConfig = {
     // Maximum bank amount before upgrades (if upgrades are used).
     baseBankCapacity: 1000000000,
 
-    // Daily reward amount.
-    dailyAmount: 100,
+    // Collect reward amount.
+    CollectAmount: 100,
 
     // Work command random payout range.
-    workMin: 10,
-    workMax: 100,
+    workMin: 100,
+    workMax: 400,
 
-    // Beg command random payout range.
-    begMin: 5,
-    begMax: 50,
+    // Sut command random payout range.
+    // Chance to succeed slut command (0.7 = 70%).
+    slutSuccessRate: 0.7,
+    slutMin: 100,
+    slutMax: 500,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
-      daily: 24 * 60 * 60 * 1000,
-      work: 60 * 60 * 1000,
-      crime: 2 * 60 * 60 * 1000,
+      collect: 0 * 06 * 0 * 0,
+      work: 0 * 60 * 0,
+      crime: 0 *  * 60 * 1000,
+      slut:,
       rob: 4 * 60 * 60 * 1000,
     },
 
@@ -214,17 +217,13 @@ export const botConfig = {
   // =========================
   tickets: {
     // Category ID where new tickets are created (null = no forced category).
-    defaultCategory: null,
+    defaultCategory: 1561064449614291036,
 
     // Role IDs allowed to manage/support tickets.
-    supportRoles: [],
+    supportRoles: [1532505977931301095],[1553801115496095804],
 
     // Priority options users/staff can assign.
     priorities: {
-      none: {
-        emoji: "⚪",
-        color: "#95A5A6",
-        label: "None",
       },
       low: {
         emoji: "🟢",
@@ -240,22 +239,16 @@ export const botConfig = {
         emoji: "🔴",
         color: "#E74C3C",
         label: "High",
-      },
-      urgent: {
-        emoji: "🚨",
-        color: "#E91E63",
-        label: "Urgent",
-      },
     },
 
     // Default priority for new tickets.
-    defaultPriority: "none",
+    defaultPriority: "low",
 
     // Category ID where closed tickets are archived.
-    archiveCategory: null,
+    archiveCategory: 1555631302978568212,
 
     // Channel ID where ticket logs are sent.
-    logChannel: null,
+    logChannel: 1553489687501611008,
   },
 
   // =========================
@@ -288,13 +281,13 @@ export const botConfig = {
   // =========================
   birthday: {
     // Role ID given to users on their birthday.
-    defaultRole: null,
+    defaultRole: 1560280871842615326,
 
     // Channel ID where birthday announcements are posted.
-    announcementChannel: null,
+    announcementChannel: 1550526413386293248,
 
     // Timezone used to calculate birthday dates.
-    timezone: "UTC",
+    timezone: "EST",
   },
 
   // =========================
@@ -372,15 +365,15 @@ export const botConfig = {
     // Welcome template posted when a user joins.
     // Placeholders: {user}, {server}, {memberCount}
     defaultWelcomeMessage:
-      "Welcome {user} to {server}! We now have {memberCount} members!",
+      "Welcome {user} to {server}!",
     // Goodbye template posted when a user leaves.
     // Placeholders: {user}, {memberCount}
     defaultGoodbyeMessage:
-      "{user} has left the server. We now have {memberCount} members.",
+      "{user} has left the server.",
     // Channel ID for welcome messages.
-    defaultWelcomeChannel: null,
+    defaultWelcomeChannel: 1550185516731859084,
     // Channel ID for goodbye messages.
-    defaultGoodbyeChannel: null,
+    defaultGoodbyeChannel: 1550185516731859084,
   },
 
   // =========================
@@ -457,9 +450,9 @@ export const botConfig = {
 
     // Community engagement systems.
     tickets: true,
-    giveaways: true,
+    giveaways: false,
     birthday: true,
-    counter: true,
+    counter: false,
 
     // Security and self-service systems.
     verification: true,
