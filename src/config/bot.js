@@ -161,18 +161,18 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "snow coins",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "snow coins",
       // Currency symbol shown in balances.
       symbol: "$",
     },
 
     // Starting balance for new users.
-    startingBalance: 0,
+    startingBalance: 500,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 1000000000,
 
     // Daily reward amount.
     dailyAmount: 100,
