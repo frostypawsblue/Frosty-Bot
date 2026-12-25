@@ -220,7 +220,7 @@ export const botConfig = {
     defaultCategory: 1561064449614291036,
 
     // Role IDs allowed to manage/support tickets.
-    supportRoles: [1532505977931301095],[1553801115496095804],
+    supportRoles: [1532505977931301095, 1553801115496095804],
 
     // Priority options users/staff can assign.
     priorities: {
