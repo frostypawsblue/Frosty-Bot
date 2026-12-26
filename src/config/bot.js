@@ -132,11 +132,9 @@ export const botConfig = {
 
       // Ticket priority color mapping.
       priority: {
-        none: "#95A5A6",
         low: "#3498db",
         medium: "#2ecc71",
         high: "#f1c40f",
-        urgent: "#e74c3c",
       },
     },
     footer: {
