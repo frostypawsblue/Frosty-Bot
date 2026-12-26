@@ -8,18 +8,18 @@ import EconomyService from '../../services/economyService.js';
 
 export default {
     data: new SlashCommandBuilder()
-        .setName('pay')
-        .setDescription('Pay another user some of your cash')
+        .setName('give')
+        .setDescription('give another user some of your cash')
         .addUserOption(option =>
             option
                 .setName('user')
-                .setDescription('User to pay')
+                .setDescription('User to give')
                 .setRequired(true)
         )
         .addIntegerOption(option =>
             option
                 .setName('amount')
-                .setDescription('Amount to pay')
+                .setDescription('Amount to give')
                 .setRequired(true)
                 .setMinValue(1)
         ),
@@ -33,7 +33,7 @@ export default {
             const amount = interaction.options.getInteger("amount");
             const guildId = interaction.guildId;
 
-            logger.debug(`[ECONOMY] Pay command initiated`, { 
+            logger.debug(`[ECONOMY] Give command initiated`, { 
                 senderId, 
                 receiverId: receiver.id,
                 amount,
@@ -42,18 +42,18 @@ export default {
 
             if (receiver.bot) {
                 throw createError(
-                    "Cannot pay bot",
+                    "Cannot give to bot",
                     ErrorTypes.VALIDATION,
-                    "You cannot pay a bot.",
+                    "You cannot give to a bot.",
                     { receiverId: receiver.id, isBot: true }
                 );
             }
             
             if (receiver.id === senderId) {
                 throw createError(
-                    "Cannot pay self",
+                    "Cannot give to yourself",
                     ErrorTypes.VALIDATION,
-                    "You cannot pay yourself.",
+                    "You cannot give to  yourself.",
                     { senderId, receiverId: receiver.id }
                 );
             }
@@ -103,7 +103,7 @@ export default {
 
             const embed = successEmbed(
                 'Payment Successful',
-                `You successfully paid **${receiver.username}** the amount of **$${amount.toLocaleString()}**!`
+                `**${receiver.username}** has recieved your **$${amount.toLocaleString()}**!`
             )
                 .addFields(
                     {
@@ -118,7 +118,7 @@ export default {
                     },
                 )
                 .setFooter({
-                    text: `Paid to ${receiver.tag}`,
+                    text: `Gave to ${receiver.tag}`,
                     iconURL: receiver.displayAvatarURL(),
                 });
 
@@ -145,5 +145,5 @@ export default {
             } catch (e) {
                     logger.warn(`Could not DM user ${receiver.id}: ${e.message}`);
             }
-    }, { command: 'pay' })
+    }, { command: 'give' })
 };
