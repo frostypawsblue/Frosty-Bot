@@ -310,11 +310,11 @@ export const botConfig = {
 
       // Allowed safety limits for account-age requirements.
       // 1 = minimum day, 365 = maximum days.
-      minAccountAge: 1,
+      minAccountAge: 14,
       maxAccountAge: 365,
 
       // If true, user receives a DM after verification.
-      sendDMNotification: true,
+      sendDMNotification: false,
 
       // Human-readable descriptions for each criteria mode.
       criteria: {
@@ -448,7 +448,7 @@ export const botConfig = {
     counter: false,
 
     // Security and self-service systems.
-    verification: true,
+    verification: false,
     reactionRoles: true,
     joinToCreate: true,
 
