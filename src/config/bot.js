@@ -196,7 +196,8 @@ export const botConfig = {
 
     // Chance to succeed when robbing (0.4 = 40%).
     robSuccessRate: 0.4,
-
+  },
+  
   // =========================
   // SHOP SETTINGS
   // =========================
