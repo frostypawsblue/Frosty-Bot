@@ -197,11 +197,6 @@ export const botConfig = {
     // Chance to succeed when robbing (0.4 = 40%).
     robSuccessRate: 0.4,
 
-    // Jail time after failed rob (milliseconds).
-    // 3600000 = 1 hour.
-    robFailJailTime: 3600000,
-  },
-
   // =========================
   // SHOP SETTINGS
   // =========================
